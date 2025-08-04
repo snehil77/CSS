@@ -1,0 +1,8 @@
+/* external css has lowest priority  */
+h1{
+    color:orange;
+
+}
+p{
+    color:orange;
+}

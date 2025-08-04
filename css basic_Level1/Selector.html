@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* element selector -> apply to all h1*/
+       
+       
+       
+        h1{
+            color:red;
+        }
+
+        /* universal selector -> apply to whole html page hasleast priority*/
+
+        *{
+            color:green;
+        }
+
+        /* class selector -> apply same changes on multiple elements of same class */
+        .h{
+            color:aqua'
+        }
+
+        /* id selector  */
+
+        #k{
+            color:blue;
+        }
+
+        /* group selector */
+        .h,#k{
+            background-color: aqua;
+        }
+ 
+        /* descendant selector -> select the particular child of paticular parent element */
+   div p{
+
+    color:pink;
+    
+   }
+
+
+    </style>
+    
+</head>
+<body>
+    <h1 class="h">heading 1</h1>
+    <p id="k">
+        this is paragraph
+    </p>
+
+    <div>
+        <p>
+            Lorem, ipsum dolor.
+        </p>
+    </div>
+    
+</body>
+</html>

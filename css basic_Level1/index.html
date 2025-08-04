@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.css">
+    <title>Document</title>
+    
+
+    <!-- internal style add to all h1 and p in html because of element selector-->
+     <!-- it has highest priority than external css -->
+
+    <style>
+        /* element selector -> h1 */
+        h1{
+                 color:red;
+
+        }
+        p{
+            color:blue;
+        }
+    </style>
+</head>
+<body>
+<!-- inline css has highest priority than other-->
+    <h1 style="color:black">Heading1</h1>
+    <p>
+        this is para 1
+    </p>
+    
+</body>
+</html>
