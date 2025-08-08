@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding:0px;
+        }
+        /* 1->create a div bar with text and bg color with opacity */
+        #first{
+            background-color: rgba(255,0,0);
+            color: rgba(0, 0,255,0.9);
+        }
+
+     
+
+        /* 2 ->change the color of the main content */
+           main{
+            height: 500px;
+            background-color:aqua;
+        }
+
+        /* 3 Add bg image to one div */
+        #img{
+           height: 50px;
+
+            background-image: url(download.png);
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+
+            /* shorthand */
+            background:green url ('download.png') no-repeat center ;
+
+        }
+
+        
+
+        
+    </style>
+</head>
+<body>
+
+    <div id="first">
+        Text
+    </div>
+
+    <main>
+        This is main 
+         <div id="img"></div>
+
+    </main>
+
+   
+    
+</body>
+</html>
